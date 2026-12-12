@@ -71,20 +71,16 @@ story is supposed to end. That is decided in the game. That
 is why you are playing the game – to find out how your
 story ends.
 
-```
-ABBREVIATIONS
+>ABBREVIATIONS
+>- PC = Player Character
+>- NPC = Non-Player Character
+>- GM = Gamemaster
+>- YZE = Year Zero Engine
 
-- PC = Player Character
-- NPC = Non-Player Character
-- GM = Gamemaster
-- YZE = Year Zero Engine
-```
 
-```
-YOU AND OTHERS
-
-Most of the rules in this document are written in the second person – i.e., speaking to "you." Rules that apply to you also apply to others in the game, both PCs and NPCs, unless explicitly stated otherwise.
-```
+>**YOU AND OTHERS**
+>
+>Most of the rules in this document are written in the second person – i.e., speaking to "you." Rules that apply to you also apply to others in the game, both PCs and NPCs, unless explicitly stated otherwise.
 
 # KEY FEATURES
 
@@ -119,12 +115,9 @@ ing always comes with a cost. This dynamic constantly pushes
 you to weigh risks and rewards, and makes the Year Zero
 Engine particularly suited for harsh, survival-focused games.
 
-```
-THESE SIDEBARS
-
-Sidebars such as this one are interspersed throughout this rules text. 
-They typically contain rules variants, comments and advice on how to play.
-```
+>THESE SIDEBARS
+>
+>Sidebars such as this one are interspersed throughout this rules text. They typically contain rules variants, comments and advice on how to play.
 
 ## PLAYER-CENTRIC
 
@@ -183,11 +176,10 @@ D6) are required to play the dice pool version YZE, preferably
 hedral dice, including D8, D10 and D12. Some rules variations
 require dice in different colors.
 
-```
-ROLLING DICE
 
-The rules will sometimes ask you to roll D3, 2D6, D66, and D100. D3 means you roll a D6 and divide the result by two, rounding up. 2D6 means you roll two six-sided dice and add the results. D66 means you roll two D6. The first die represents the tens digit and the second die represents the ones digit. That generates a result between 11 and 66. D100 means you roll two D10. The first represents the tens digit and the second the ones digit. A double zero counts as 100. You can even roll D666, by rolling three six-sided dice. The first die then counts as the hundreds digit, the second as the tens digit and the third as the ones digit.
-```
+>**ROLLING DICE**
+>
+>The rules will sometimes ask you to roll D3, 2D6, D66, and D100. D3 means you roll a D6 and divide the result by two, rounding up. 2D6 means you roll two six-sided dice and add the results. D66 means you roll two D6. The first die represents the tens digit and the second die represents the ones digit. That generates a result between 11 and 66. D100 means you roll two D10. The first represents the tens digit and the second the ones digit. A double zero counts as 100. You can even roll D666, by rolling three six-sided dice. The first die then counts as the hundreds digit, the second as the tens digit and the third as the ones digit.
 
 ## CUSTOM CARDS
 
@@ -252,17 +244,15 @@ This SRD does not include a character sheet, as any YZE
 game will need a sheet adapted to the specific rules version
 and game setting.
 
-```
-SEVEN STEPS OF CREATION
-
-1.  Choose your archetype.
-2.  Determine your attributes.
-3.  Determine your skills.
-4.  Choose your starting specialty.
-5.  Determine your personality traits.
-6.  Pick your gear.
-7.  Choose a name.
-```
+>**SEVEN STEPS OF CREATION**
+>
+>1.  Choose your archetype.
+>2.  Determine your attributes.
+>3.  Determine your skills.
+>4.  Choose your starting specialty.
+>5.  Determine your personality traits.
+>6.  Pick your gear.
+>7.  Choose a name.
 
 How you create your player character is explained in detail in
 this chapter. The summary below is a helpful overview. Grab a
@@ -501,15 +491,13 @@ number of regular items up to its own carry limit, and twice
 that number if you dismount and lead it. Vehicles can store
 even more gear.
 
-```
-ENCUMBRANCE VARIANTS
-
-The YZE encumbrance rules can be modified according to the type of game. Two options follow below.
-
-Weapons at Hand: In this variant, you can have up to three hand-held weapons at hand, which means that they are kept in a sheath or holster or otherwise readily available for use in combat. Weapons kept at hand do not count toward your encumbrance. Any helmet or armor worn on your body also does not count toward your encumbrance. This variant reduces record-keeping.
-
-NO ENCUMBRANCE: If your YZE game is not focused on gear, you can do away with encumbrance rules.
-```
+>**ENCUMBRANCE VARIANTS**
+>
+>The YZE encumbrance rules can be modified according to the type of game. Two options follow below.
+>
+>_Weapons at Hand_: In this variant, you can have up to three hand-held weapons at hand, which means that they are kept in a sheath or holster or otherwise readily available for use in combat. Weapons kept at hand do not count toward your encumbrance. Any helmet or armor worn on your body also does not count toward your encumbrance. This variant reduces record-keeping.
+>
+>_No Encumbrance_: If your YZE game is not focused on gear, you can do away with encumbrance rules.
 
 # CONSUMABLES
 
