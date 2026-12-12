@@ -696,11 +696,9 @@ particular situation.
 
 You have one last chance if you really need to succeed - you can push the roll.
 
-```
-CUSTOM DICE
-
-Several YZE games have sets of custom dice available. These often have special symbols on the 1 and 6 sides, to make it easier to identify successes and banes.
-```
+>**CUSTOM DICE**
+>
+>Several YZE games have sets of custom dice available. These often have special symbols on the 1 and 6 sides, to make it easier to identify successes and banes.
 
 ## DIFFERENT COLORS
 
@@ -821,11 +819,9 @@ push the roll.
 You can only push a skill roll once. If you don’t succeed on
 your second try, you are stuck dealing with the consequences.
 
-```text
-WHAT PUSHING MEANS
-
-How a pushed roll plays out in story terms depends on what skill you are using. It can take the form of a great physical exertion, total mental focus, or emotional strain.
-```
+>**WHAT PUSHING MEANS**
+>
+>How a pushed roll plays out in story terms depends on what skill you are using. It can take the form of a great physical exertion, total mental focus, or emotional strain.
 
 # ONLY ONE CHANCE
 
@@ -969,11 +965,9 @@ roll a tie as the active party in an opposed roll, but in some
 cases, ties have specific effects. If a tie needs to be broken, re-
 roll the opposed roll to determine the outcome.
 
-```
-NPCS AND SKILLS
-
-Non-Player Characters use skills in the same way as player characters. The GM rolls dice for them, and they can push their rolls just like PCs can. But the GM only has to roll for actions that affect a PC directly – for example, if the NPC is attacking a player character or is attempting to save them. When an NPC performs an action that does not directly affect a PC, the GM can simply decide what happens, without rolling dice.
-```
+>**NPCS AND SKILLS**
+>
+>Non-Player Characters use skills in the same way as player characters. The GM rolls dice for them, and they can push their rolls just like PCs can. But the GM only has to roll for actions that affect a PC directly – for example, if the NPC is attacking a player character or is attempting to save them. When an NPC performs an action that does not directly affect a PC, the GM can simply decide what happens, without rolling dice.
 
 # GEAR
 
@@ -1153,22 +1147,22 @@ information whether you as a player want to or not.
 PERSUADING A GROUP: When you want to Persuade a whole
 group, you usually address the group’s leader or spokesperson.
 
-```
-NEGOTIATING POSITION
-
-Your chances of Persuading someone are affected by your negotiating position. Each of the following factors gives you +1 modifier to the roll:
- ✦ Your request doesn’t cost your opponent anything.
- ✦ Your opponent has suffered damage or stress.
- ✦ Your opponent is in custody or held captive by you.
- ✦ You have helped your opponent previously.
- ✦ You present your case very well (determined by the GM).
-
-Each of the following factors gives you a −1 modifier to the roll:
- ✦ Your opponent must take a serious risk or make a sacrifice to help you.
- ✦ Your opponent has nothing to gain by helping you.
- ✦ You are held captive by your opponent.
- ✦ You are having trouble hearing or understanding each other.
-```
+>**NEGOTIATING POSITION**
+>
+>Your chances of Persuading someone are affected by your negotiating position. Each of the following factors gives you +1 modifier to the roll:
+>
+> ✦ Your request doesn’t cost your opponent anything.</br>
+> ✦ Your opponent has suffered damage or stress.</br>
+> ✦ Your opponent is in custody or held captive by you.</br>
+> ✦ You have helped your opponent previously.</br>
+> ✦ You present your case very well (determined by the GM).</br>
+>
+>Each of the following factors gives you a −1 modifier to the roll:
+>
+>✦ Your opponent must take a serious risk or make a sacrifice to help you.</br>
+>✦ Your opponent has nothing to gain by helping you.</br>
+>✦ You are held captive by your opponent.</br>
+>✦ You are having trouble hearing or understanding each other.</br>
 
 # SPECIALTIES
 
@@ -1185,11 +1179,9 @@ This section includes a limited number of general specialties, as the selection 
 tailored to its setting and theme. The specialties listed here
 should be considered examples only.
 
-```
-TIERED SPECIALTIES
-
-In most YZE games, specialties are not rated – you either have them or you don’t. Some games, however, have specialties tiered in ranks – usually three. Each rank gives you additional bonuses or effects. Tiered specialties give the game more complexity and “crunch.” Low-crunch games don’t even need specialties at all.
-```
+>**TIERED SPECIALTIES**
+>
+>In most YZE games, specialties are not rated – you either have them or you don’t. Some games, however, have specialties tiered in ranks – usually three. Each rank gives you additional bonuses or effects. Tiered specialties give the game more complexity and “crunch.” Low-crunch games don’t even need specialties at all.
 
 ## BODYGUARD
 
@@ -1275,11 +1267,9 @@ You get a +1 modifier to all Persuasion rolls in situations
 where singing or playing an instrument is helpful. The GM has
 final say.
 
-```
-WILL POWERSPECIALTIES
-
-Some Year Zero Engine games include specialties that require Willpower Points to use (page 30). Such specialties are typically reserved for specific archetypes or character classes.
-```
+>**WILL POWERSPECIALTIES**
+>
+>Some Year Zero Engine games include specialties that require Willpower Points to use (page 30). Such specialties are typically reserved for specific archetypes or character classes.
 
 ## PACK MULE
 
@@ -1327,11 +1317,9 @@ use this type of weapon, you get a +1 modifier. You can choose
 this specialty several times, once for each weapon type. You
 can be a specialist at fighting unarmed.
 
-```
-MAGIC SPECIALTIES
-
-In YZE games that include magic, each discipline of magic is typically a specialty of its own. Such pecialties of magic are usually tiered (page 13) and use Willpower Points (page 30).
-```
+>**MAGIC SPECIALTIES**
+>
+>In YZE games that include magic, each discipline of magic is typically a specialty of its own. Such pecialties of magic are usually tiered (page 13) and use Willpower Points (page 30).
 
 # **[4]** COMBAT & DAMAGE
 
@@ -1353,11 +1341,9 @@ In pre-made scenario material, zones are usually indicated
 on a location map. In random encounters created on the fly, the
 GM can make a quick sketch of the area or simply describe it.
 
-```
-PLAYING WITHOUT MAPS
-
-Although maps can be useful, you can always choose not to use them and let certain conflicts play out only in the “theater of the mind.” This can be a good solution in close quarters conflicts between a small number of combatants.
-```
+>**PLAYING WITHOUT MAPS**
+>
+>Although maps can be useful, you can always choose not to use them and let certain conflicts play out only in the “theater of the mind.” This can be a good solution in close quarters conflicts between a small number of combatants.
 
 ## ZONE FEATURES
 
@@ -1449,11 +1435,10 @@ immediately exchange their initiative when just given a new
 one. They may, however, exchange this new initiative in the
 following Round.
 
-```
-HIDDEN INITIATIVE
+>**HIDDEN INITIATIVE**
+>
+>As an alternative rule to create more uncertainty, you can keep initiative cards secret. The GM then calls out initiative numbers, starting at #1, and each combatant shows their card and performs their actions once their number comes up. In this variant, the initiative must be drawn again at the start of each round.
 
-As an alternative rule to create more uncertainty, you can keep initiative cards secret. The GM then calls out initiative numbers, starting at #1, and each combatant shows their card and performs their actions once their number comes up. In this variant, the initiative must be drawn again at the start of each round.
-```
 ## YOUR TURN
 
 The point in the initiative order at which you act is called your
@@ -1473,11 +1458,9 @@ individual. All the NPCs in that group act at the same point in
 the round order. In what order they act individually within the
 group is up to the GM.
 
-```
-MARK YOUR ACTIONS
-
-Because helping and reactive actions occur out of turn, it can be hard to keep track of how many actions the combatants have performed. A tip is to keep track of this by turning the initiative card 90 degrees for every performed action. Turn it to the left for a fast action and to the right for a slow action, and all the way around 180 degrees once both actions in the turn are used up. All actions are refreshed at the start of each round.
-```
+>**MARK YOUR ACTIONS**
+>
+>Because helping and reactive actions occur out of turn, it can be hard to keep track of how many actions the combatants have performed. A tip is to keep track of this by turning the initiative card 90 degrees for every performed action. Turn it to the left for a fast action and to the right for a slow action, and all the way around 180 degrees once both actions in the turn are used up. All actions are refreshed at the start of each round.
 
 # SLOW & FAST ACTIONS
 
@@ -1666,7 +1649,6 @@ the round, but never from one round to the next.
 
 ### CLOSE COMBAT MODIFIERS
 
-
 |FACTOR|MODIFIER|
 |---|---|
 |Attacker prone|−2|
@@ -1762,17 +1744,15 @@ hit again, you may make a third attack. Even if this also hits,
 you don’t get more attacks. After all attacks are resolved, you
 must make a supply roll (page 7) for ammunition.
 
-```
-AMMO DICE
-
-If you want more detail and complexity for managing firearms, you can use the ammo dice system. Ammo dice are always D6s, and should have a separate color from base dice. In this system, all firearms have a rate of fire (RoF) rating, from 2 for a typical pistol to 5 or 6 for full-auto weapons.
-
-You can add as many ammo dice to your attack as you like, from zero up to RoF or the number of rounds left in the magazine minus one, whichever is lower. For example, if you have three rounds left, you can add up to two ammo dice. If you have only one round left, you cannot add any ammo dice to our roll. In this case, or if you choose to use no ammo dice, only one (1) round of ammunition is used in the attack.
-
-Rolling a 6 on an ammo die is a success just like with a D6 base die, but successes on ammo dice do not contribute to hitting your target. Instead, if your attack hits (checking only the base dice), each success your ammo dice can be used to either increase the damage by one step or to trigger an additional hit on the same target or on a secondary target in the same zone. Each additional hit inflicts base damage and the damage is increased by one for each further success you spend on it.
-
-After your roll, you sum up the D6 digits on all of your ammo dice, then add one (1) to the result. This sum is the total amount of ammunition you have spent on the attack. If the sum on your ammo dice is equal to or more than the number of rounds you have left in the magazine, your magazine is completely emptied.
-```
+>**AMMO DICE**
+>
+>If you want more detail and complexity for managing firearms, you can use the ammo dice system. Ammo dice are always D6s, and should have a separate color from base dice. In this system, all firearms have a rate of fire (RoF) rating, from 2 for a typical pistol to 5 or 6 for full-auto weapons.
+>
+>You can add as many ammo dice to your attack as you like, from zero up to RoF or the number of rounds left in the magazine minus one, whichever is lower. For example, if you have three rounds left, you can add up to two ammo dice. If you have only one round left, you cannot add any ammo dice to our roll. In this case, or if you choose to use no ammo dice, only one (1) round of ammunition is used in the attack.
+>
+>Rolling a 6 on an ammo die is a success just like with a D6 base die, but successes on ammo dice do not contribute to hitting your target. Instead, if your attack hits (checking only the base dice), each success your ammo dice can be used to either increase the damage by one step or to trigger an additional hit on the same target or on a secondary target in the same zone. Each additional hit inflicts base damage and the damage is increased by one for each further success you spend on it.
+>
+>After your roll, you sum up the D6 digits on all of your ammo dice, then add one (1) to the result. This sum is the total amount of ammunition you have spent on the attack. If the sum on your ammo dice is equal to or more than the number of rounds you have left in the magazine, your magazine is completely emptied.
 
 ## OVERWATCH
 
@@ -1820,7 +1800,8 @@ rolls (page 9). If the bonus is reduced to zero, the weapon
 breaks and needs to be repaired using the Crafting skill.
 
 DAMAGE: Indicates your base damage rating, i.e. how many
-points of damage your opponent suffers if your attack is successful. If you roll extra successes, you deal additional damage.
+points of damage your opponent suffers if your attack is successful. 
+If you roll extra successes, you deal additional damage.
 
 RANGE: Indicates the maximum range category at which the
 weapon can be used.
@@ -1828,15 +1809,12 @@ weapon can be used.
 WEIGHT: Indicates how many regular items the weapon
 counts as in the inventory list.
 
-```
-OTHER RATINGS
-
-In some YZE games, weapons have additional ratings. Examples
-are listed below:
- ✦ CRIT THRESHOLD: If you inflict damage equal to or in excess of the Crit threshold in a single attack, you inflict a critical injury (page 21) on the target, even if they are not broken by the damage.
- ✦ CRIT DIE: In some YZE systems, the weapon indicates which die roll to roll to determine which critical injury is inflicted.
- ✦ RATE OF FIRE: This rating is used for the ammo dice rules for firearms (page 19).
-```
+>**OTHER RATINGS**
+>
+>In some YZE games, weapons have additional ratings. Examples are listed below:
+> ✦ CRIT THRESHOLD: If you inflict damage equal to or in excess of the Crit threshold in a single attack, you inflict a critical injury (page 21) on the target, even if they are not broken by the damage.
+> ✦ CRIT DIE: In some YZE systems, the weapon indicates which die roll to roll to determine which critical injury is inflicted.
+> ✦ RATE OF FIRE: This rating is used for the ammo dice rules for firearms (page 19).
 
 |WEAPONS||||||
 |---|---|---|---|---|---|
@@ -1862,22 +1840,19 @@ Resolve scores, directly reduce your attributes, or give you
 conditions (page 21).
 
 SUFFERING DAMAGE & STRESS
-You can suffer damage in many ways. These are the most
-common:
+You can suffer damage in many ways. These are the most common:
 - ✦ PUSHING: How pushing rolls can inflict damage and stress is described on page 9. Armor has no effect against damage from pushing.
 - ✦ ATTACKS: Whenever you attack someone in combat, you inflict damage equal to the base damage rating of the
 weapon, plus one additional point of damage for each extra success rolled beyond the first. The same goes for damage from explosions, fire, etc.
 - ✦ STRESSFUL SITUATIONS: When your PC is subjected to fear or a stressful situation, the GM determines the potential stress inflicted (see the table on page 20). You then make an Insight roll (not an action) – each success rolled eliminates one point of potential stress. You can push the roll, but at the risk of suffering even more stress if you get any on the re-roll.
 
-```
-ATTRIBUTE DAMAGE
-
-In some YZE games, damage is inflicted directly on your core attributes. When pushing a roll, you suffer damage to the attribute rolled for. Only base dice from the attribute count, not from skills.
-
-Physical attacks typically reduce your Strength, but some phenomena can target the other attributes as well. In a game using attribute damage, “damage” means damage to Strength unless otherwise specified.
-
-Games with attribute damage don’t use the term “stress” – instead, stressful situations inflict damage to your Wits.
-```
+>**ATTRIBUTE DAMAGE**
+>
+>In some YZE games, damage is inflicted directly on your core attributes. When pushing a roll, you suffer damage to the attribute rolled for. Only base dice from the attribute count, not from skills.
+>
+>Physical attacks typically reduce your Strength, but some phenomena can target the other attributes as well. In a game using attribute damage, “damage” means damage to Strength unless otherwise specified.
+>
+>Games with attribute damage don’t use the term “stress” – instead, stressful situations inflict damage to your Wits.
 
 |STRESSFUL SITUATIONS||
 |---|---|
@@ -1982,9 +1957,7 @@ critical injury however.
 
 ## RECOVERY
 
-Being broken is not fatal in itself – only critical injuries (page
-21) can actually kill you. There are two ways to recover
-after being broken, assuming you’re not dead.
+Being broken is not fatal in itself – only critical injuries (page 21) can actually kill you. There are two ways to recover after being broken, assuming you’re not dead.
 
 GETTING HELP: Someone can help you recover by using the
 Healing skill. This is a slow action. If the roll is successful,
@@ -1999,11 +1972,9 @@ of damage or stress per shift. This assumes that you are not
 starving, dehydrated, or hypothermic (page 25). You can
 heal damage and stress at the same time.
 
-```
-BROKEN NPCS
-
-NPCs can be broken in the same ways as PCs. An NPC can use Healing on a PC and vice versa. However, dice are usually not rolled when an NPC heals another NPC – instead, the GM decides what happens. The GM can also decide that a minor NPC who is broken by damage simply dies.
-```
+>**BROKEN NPCS**
+>
+>NPCs can be broken in the same ways as PCs. An NPC can use Healing on a PC and vice versa. However, dice are usually not rolled when an NPC heals another NPC – instead, the GM decides what happens. The GM can also decide that a minor NPC who is broken by damage simply dies.
 
 # CRITICAL INJURIES
 
@@ -2014,11 +1985,9 @@ Critical injuries are dangerous, even lethal, injuries to your body or mind. The
 - ✦ You suffer a physical critical injury when an attack against you inflicts damage equal to or in excess of the Crit thresh old of the weapon.
 - ✦ You suffer a physical critical injury when an attack against you rolls two or more successes.
 
-```
-PUSHED DAMAGE
-
-There is one case where you don’t risk any critical injury when broken: when you push a roll so hard that you break yourself. This is very rare, but it can happen. This means you can never kill yourself by pushing a roll.
-```
+>**PUSHED DAMAGE**
+>
+>There is one case where you don’t risk any critical injury when broken: when you push a roll so hard that you break yourself. This is very rare, but it can happen. This means you can never kill yourself by pushing a roll.
 
 ROLLING FOR THE CRIT
 When you suffer a critical injury, roll on a table to see what it
@@ -2074,11 +2043,9 @@ that day counts double.
 DAMAGE: Note that you can heal all of your damage, but still
 suffer the effects of a critical injury.
 
-```
-OTHER TYPES OF DAMAGE
-
-For some special types of physical damage – for example from fire, cold, starvation, etc. – the critical damage table is not used. Instead, the effects of being broken by these forms of damage are described in the relevant rules section below.
-```
+>**OTHER TYPES OF DAMAGE**
+>
+>For some special types of physical damage – for example from fire, cold, starvation, etc. – the critical damage table is not used. Instead, the effects of being broken by these forms of damage are described in the relevant rules section below.
 
 ### CRITICAL INJURIES – PHYSICAL
 |D66|INJURY|LETHAL|TIMELIMIT|EFFECTS|HEALING TIME|
@@ -2477,11 +2444,9 @@ A PC or NPC is allowed to cancel a planned maneuver, but
 no other maneuver may be chosen instead – the participant
 simply does nothing in the round.
 
-```
-RUNNERS vs VEHICLES
-
-If one participant in a chase is running while the other is in a vehicle, the chase rules work normally – just use the applicable skill for each participant. In a bustling street environment, it’s not necessarily faster to be driving, but the driver will be more protected. However, in a more open environment where the greater speed of a vehicle comes into play, the participant in a vehicle gets a +2 modifier to all Pursue/Flee rolls in a chase against an opponent on foot.
-```
+>**RUNNERS vs VEHICLES**
+>
+>If one participant in a chase is running while the other is in a vehicle, the chase rules work normally – just use the applicable skill for each participant. In a bustling street environment, it’s not necessarily faster to be driving, but the driver will be more protected. However, in a more open environment where the greater speed of a vehicle comes into play, the participant in a vehicle gets a +2 modifier to all Pursue/Flee rolls in a chase against an opponent on foot.
 
 ## CHASE MANEUVERS
 
@@ -2535,13 +2500,11 @@ OTHER: You do something not covered by any other maneuver.
 Typically, this means no movement relative to the other
 participant during the Round. The GM has final say.
 
-```
-MULTIPLE PARTICIPANTS
-
-If there are more than two participants in a chase, there are two ways to resolve it. The simplest way is to divide the participants into two sides. Only the slowest person/vehicle on each side – the one with the lowest skill level after the Maneuverability modifier (free choice on a tie) – performs maneuvers and rolls dice, except for the Stand and Shoot maneuver, which all participants on the side can perform.
-
-A more complex way to resolve chases with multiple participants is to let each perform maneuvers separately. You will then need to keep track of the relative distances between each participant. A sheet of paper indicating range bands can be useful for this. In this model, the Pursue/Flee maneuver will move you forward relative to all other participants in the chase. For all other maneuvers, you must indicate which other participant you wish to target, and all limitations refer to your position relative to the target. You count as pursuer in relation to all participants in front of you, and as prey in relation to all participants behind you.
-```
+>**MULTIPLE PARTICIPANTS**
+>
+>If there are more than two participants in a chase, there are two ways to resolve it. The simplest way is to divide the participants into two sides. Only the slowest person/vehicle on each side – the one with the lowest skill level after the Maneuverability modifier (free choice on a tie) – performs maneuvers and rolls dice, except for the Stand and Shoot maneuver, which all participants on the side can perform.
+>
+>A more complex way to resolve chases with multiple participants is to let each perform maneuvers separately. You will then need to keep track of the relative distances between each participant. A sheet of paper indicating range bands can be useful for this. In this model, the Pursue/Flee maneuver will move you forward relative to all other participants in the chase. For all other maneuvers, you must indicate which other participant you wish to target, and all limitations refer to your position relative to the target. You count as pursuer in relation to all participants in front of you, and as prey in relation to all participants behind you.
 
 ## CHASE OBSTACLES
 
@@ -2558,13 +2521,11 @@ affect the maneuvers chosen by the participants in different
 situation at hand, or even choose to create obstacles freely
 as needed.
 
-```
-FIRING FROM VEHICLES
-
-Passengers can make ranged attacks from a vehicle in a chase, and these attacks are performed immediately after the driver’s maneuver is resolved. However, such attacks get a −2 modifier if the driver performs any maneuver except Stand and Shoot.
-
-Advanced military and police vehicles can have mounted weapons with targeting systems. Such weapons can be fired by a gunner without a penalty even when the driver does not Stand and Shoot. Some very advanced vehicles even have automated targeting systems with their own Marksmanship skill and can fire at the driver’s command (no action), eliminating the need for a gunner.
-```
+>**FIRING FROM VEHICLES**
+>
+>Passengers can make ranged attacks from a vehicle in a chase, and these attacks are performed immediately after the driver’s maneuver is resolved. However, such attacks get a −2 modifier if the driver performs any maneuver except Stand and Shoot.
+>
+>Advanced military and police vehicles can have mounted weapons with targeting systems. Such weapons can be fired by a gunner without a penalty even when the driver does not Stand and Shoot. Some very advanced vehicles even have automated targeting systems with their own Marksmanship skill and can fire at the driver’s command (no action), eliminating the need for a gunner.
 
 ||<div style="width:200px">FOOT CHASE OBSTACLES</div>|
 |---|---|
@@ -2709,11 +2670,9 @@ so in the description of the spell.
 |11|The spell backfires. An offensive spell affects you instead of your intended target. A protective or healing spell wounds instead of heal- ing. A shapeshift goes horribly wrong and you become a dumb animal. A summoned undead, demon, or illusion turns against you. The GM specifies the details.|
 |12| Your magic rips open a rift to another dimension, and a demon pulls you over to the other side. Time to make a new character. Your old character will come back as an NPC after D66 days but will be… changed.|
 
-```
-RITUALS
-
-Some complicated spells can’t be cast as an action in combat, as they require more time and preparation. A typical ritual takes a shift of time to perform. Rituals often have other prerequisites, such as ingredients that must be used to perform the ritual.
-```
+>**RITUALS**
+>
+>Some complicated spells can’t be cast as an action in combat, as they require more time and preparation. A typical ritual takes a shift of time to perform. Rituals often have other prerequisites, such as ingredients that must be used to perform the ritual.
 
 ## GENERAL SPELLS
 
@@ -2732,17 +2691,13 @@ than a human) from magic. The power level of any spells
 cast against that person or place during the Quarter Day is
 decreased by the power level of the Magical Seal.
 
-```
-GRIMOIRES
+>**GRIMOIRES**
+>
+>You don’t need your spells written down to cast them, but it makes it easier to get it right. Grimoires are highly sought-after artifacts among sorcerers. If you cast a spell from a book or a scroll, its rank is considered one step lower than usual. In combat, you must spend a fast action readying your grimoire before you can cast the spell.
 
-You don’t need your spells written down to cast them, but it makes it easier to get it right. Grimoires are highly sought-after artifacts among sorcerers. If you cast a spell from a book or a scroll, its rank is considered one step lower than usual. In combat, you must spend a fast action readying your grimoire before you can cast the spell.
-```
-
-```
-NPCS & SPELLCASTING
-
-NPCs don’t have pools of Willpower Points. Instead, when an NPC casts a spell, the GM may simply choose a base power level up to the caster’s rank in the magic discipline used. Roll normally to determine any overcharging or magic mishap.
-```
+>**NPCS & SPELLCASTING**
+>
+>NPCs don’t have pools of Willpower Points. Instead, when an NPC casts a spell, the GM may simply choose a base power level up to the caster’s rank in the magic discipline used. Roll normally to determine any overcharging or magic mishap.
 
 ### SENSE MAGIC
 - ✦ RANK 1
@@ -3808,11 +3763,9 @@ If you are in a real rush, you can even attempt to march for
 a fourth shift in the day. In that case, you must roll for Stamina
 again as outlined above, but the roll gets a −2 modifier.
 
-```
-NAVIGATION
-
-When moving off-road through a hex with no road in it, no matter if you are marching or driving, one person in your group must make a Survival roll to enter a new hex. If the roll fails, you enter another hex than the one intended. Roll any die – on an even roll, you enter the hex to the right of the target hex, and on an odd roll, the hex to the left.
-```
+>**NAVIGATION**
+>
+>When moving off-road through a hex with no road in it, no matter if you are marching or driving, one person in your group must make a Survival roll to enter a new hex. If the roll fails, you enter another hex than the one intended. Roll any die – on an even roll, you enter the hex to the right of the target hex, and on an odd roll, the hex to the left.
 
 ## DRIVING
 
@@ -4097,4 +4050,4 @@ across a lake or on an ocean. Sea travel works just like driving
 on land. Passengers on a boat can rest or even sleep, as long as
 they don’t keep watch, fish or perform some other action.
 
-Not for resale. Permission granted to print or photocopy this document for personal use only.Standard Reference Document v1.0
+Not for resale. Permission granted to print or photocopy this document for personal use only. Standard Reference Document v1.0
